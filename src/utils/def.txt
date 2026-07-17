@@ -1,0 +1,107 @@
+public lastTick = 1783641600000
+  public time: TimeState = {
+    year: 1,
+    day: 25,
+    hour: 22,
+    minute: 46,
+    season: 'Spring',
+    time: 'Night',
+  }
+  public env: EnvironmentState = {
+    weather: 'Overcast',
+    temp: 18,
+    vis: 85,
+    humidity: 68,
+    wind: 12,
+    windDir: 'SW',
+    aqi: 82,
+    rad: 0.06,
+    threatModifier: 1,
+  }
+  public infra: InfrastructureState = {
+    comms: {
+      status: 'Operational',
+      health: 80,
+      efficiency: 0.8,
+      powerRequired: 40,
+      workersAssigned: 20,
+    },
+    defence: {
+      status: 'Operational',
+      health: 80,
+      efficiency: 0.8,
+      powerRequired: 180,
+      workersAssigned: 50,
+    },
+    medical: {
+      status: 'Operational',
+      health: 80,
+      efficiency: 0.8,
+      powerRequired: 100,
+      workersAssigned: 50,
+    },
+    water: {
+      status: 'Operational',
+      health: 80,
+      efficiency: 0.8,
+      powerRequired: 220,
+      workersAssigned: 20,
+      output: 100,
+      quality: 0.9,
+    },
+    power: {
+      status: 'Operational',
+      health: 80,
+      efficiency: 0.8,
+      powerRequired: 0,
+      workersAssigned: 20,
+      output: 1000,
+    },
+  }
+  public resources: ResourceState = {
+    food: {
+      current: 8500,
+      capacity: 12000,
+      production: 75,
+      consumption: 60,
+    },
+    water: {
+      current: 18000,
+      capacity: 25000,
+      production: 100,
+      consumption: 85,
+    },
+    medicine: {
+      current: 650,
+      capacity: 1200,
+      production: 2,
+      consumption: 1,
+    },
+    ammo: {
+      current: 12000,
+      capacity: 20000,
+      production: 20,
+      consumption: 0,
+    },
+    buildingMaterials: {
+      current: 1800,
+      capacity: 5000,
+      production: 5,
+      consumption: 0,
+    },
+    spareParts: {
+      current: 750,
+      capacity: 2000,
+      production: 3,
+      consumption: 0,
+    },
+  }
+  public curEvent: RandomEvent | null = null
+  public prevEvent: RandomEvent | null = null
+  public people: Person[] = getRandomPeople(500)
+  public colony: ColonyState = {
+    population: 500,
+    infected: 0,
+    morale: 100,
+    status: 'Stable',
+  }
